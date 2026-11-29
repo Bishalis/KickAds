@@ -42,7 +42,7 @@ export function SocialAuthButtons() {
         <FcGoogle size={22} />
         <span>{isPending === "google" ? "Connecting..." : "Google"}</span>
       </button>
-      <button
+      {/* <button
         type="button"
         onClick={() => signInWithProvider("azure")}
         disabled={Boolean(isPending)}
@@ -50,7 +50,7 @@ export function SocialAuthButtons() {
       >
         <Image src={microsoftIcon} alt="" className="h-5 w-5" />
         <span>{isPending === "azure" ? "Connecting..." : "Microsoft"}</span>
-      </button>
+      </button> */}
       {error && <p className="text-sm text-destructive" role="alert">{error}</p>}
     </div>
   );

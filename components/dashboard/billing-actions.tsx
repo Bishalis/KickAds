@@ -84,7 +84,7 @@ export function BillingActions({ usage }: { usage: PlanUsage }) {
         </button>
       )}
       {billing.hasBillingAccount && (usage.plan === "premium" || billing.subscriptionStatus) && (
-        <button type="button" onClick={() => go("/api/billing/portal")} disabled={pending} className={`${buttonClass} border border-gray-300 bg-white text-gray-700 hover:bg-gray-50`}>
+        <button type="button" onClick={() => go("/api/billing/portal")} disabled={pending} className={`${buttonClass} border border-gray-300 bg-primary text-gray-700 hover:bg-gray-50`}>
           Manage billing
         </button>
       )}

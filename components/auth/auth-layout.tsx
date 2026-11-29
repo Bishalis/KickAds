@@ -16,7 +16,7 @@ export function AuthLayout({
   children,
   heroTitle = "Explore upcoming KickAds features",
   heroDescription = "Connect with KickAds tools, automated email unsubscribes, and shield features to keep your inbox clean with minimal effort.",
-  promoText = "Use code KICK20 for 20% off Premium.",
+  // promoText = "Use code KICK20 for 20% off Premium.",
 }: AuthLayoutProps) {
   return (
     <div className="min-h-screen grid grid-cols-1 lg:grid-cols-12 bg-white">
@@ -84,11 +84,11 @@ export function AuthLayout({
             {heroDescription}
           </p>
 
-          {promoText && (
+          {/* {promoText && (
             <div className="inline-block px-4 py-2.5 rounded-xl bg-purple-900/40 border border-purple-500/20 text-sm font-medium text-purple-100">
               {promoText}
             </div>
-          )}
+          )} */}
 
           <div className="pt-2">
             <Link
@@ -102,7 +102,7 @@ export function AuthLayout({
 
         {/* Bottom Quote / Badge */}
         <div className="relative z-10 pt-6 border-t border-purple-800/40 flex items-center justify-between text-xs text-purple-300/80">
-          <span>Trusted by 10,000+ users worldwide</span>
+          <span>Trusted by 500+ users worldwide</span>
           <span>100% Secure & Private</span>
         </div>
       </div>
