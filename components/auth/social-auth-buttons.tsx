@@ -1,9 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+// import Image from "next/image";
 import { FcGoogle } from "react-icons/fc";
-import microsoftIcon from "@/public/microsoft-icon.svg";
+// import microsoftIcon from "@/public/microsoft-icon.svg";
 
 import { createClient } from "@/lib/supabase/client";
 
